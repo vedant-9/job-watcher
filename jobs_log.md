@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 30 Nov 2026, 03:15 AM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Citi**: [Data Engineer Python Developer](https://citi.eightfold.ai/careers/job/859037923709) - Pune - 4+ yrs
+
+---
+
 ## 29 Nov 2026, 06:50 PM IST - 47 new job(s)
 
 ### Pune (12)
