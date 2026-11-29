@@ -695,39 +695,6 @@
       "note": "Eightfold feed blocks automated requests (403); the Micron Workday entry works"
     },
     {
-      "name": "Citi",
-      "ats": "eightfold",
-      "host": "citi.eightfold.ai",
-      "domain": "citi.com",
-      "search": "software engineer",
-      "location": "Pune",
-      "max_results": 100,
-      "enabled": false,
-      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
-    },
-    {
-      "name": "Citi (Bengaluru)",
-      "ats": "eightfold",
-      "host": "citi.eightfold.ai",
-      "domain": "citi.com",
-      "search": "software engineer",
-      "location": "Bengaluru",
-      "max_results": 100,
-      "enabled": false,
-      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
-    },
-    {
-      "name": "Citi (Hyderabad)",
-      "ats": "eightfold",
-      "host": "citi.eightfold.ai",
-      "domain": "citi.com",
-      "search": "software engineer",
-      "location": "Hyderabad",
-      "max_results": 100,
-      "enabled": false,
-      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
-    },
-    {
       "name": "Commvault",
       "ats": "greenhouse",
       "slug": "commvault"
@@ -823,6 +790,20 @@
       "tenant": "comscore",
       "site": "external",
       "search": "software engineer"
+    },
+    {
+      "name": "Citi",
+      "ats": "eightfold_pcsx",
+      "host": "citi.eightfold.ai",
+      "domain": "citi.com",
+      "search": "software engineer",
+      "locations": [
+        "Pune",
+        "Hyderabad",
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "max_pages": 4
     }
   ],
   "include_remote": true,

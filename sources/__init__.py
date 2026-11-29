@@ -8,7 +8,7 @@ To add a new kind of site: create <name>.py here and add its name to NAMES below
 """
 import importlib
 
-NAMES = ["greenhouse", "lever", "ashby", "workday", "eightfold", "smartrecruiters", "atlassian", "apple"]
+NAMES = ["greenhouse", "lever", "ashby", "workday", "eightfold", "eightfold_pcsx", "smartrecruiters", "atlassian", "apple"]
 
 _MODULES, IMPORT_ERRORS = {}, {}
 for _n in NAMES:
