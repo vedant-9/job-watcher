@@ -701,7 +701,9 @@
       "domain": "citi.com",
       "search": "software engineer",
       "location": "Pune",
-      "max_results": 100
+      "max_results": 100,
+      "enabled": false,
+      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
     },
     {
       "name": "Citi (Bengaluru)",
@@ -710,7 +712,9 @@
       "domain": "citi.com",
       "search": "software engineer",
       "location": "Bengaluru",
-      "max_results": 100
+      "max_results": 100,
+      "enabled": false,
+      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
     },
     {
       "name": "Citi (Hyderabad)",
@@ -719,7 +723,106 @@
       "domain": "citi.com",
       "search": "software engineer",
       "location": "Hyderabad",
-      "max_results": 100
+      "max_results": 100,
+      "enabled": false,
+      "note": "Eightfold feed returns HTTP 403 (blocks automated reads). Use Citi's own job alert or a referral"
+    },
+    {
+      "name": "Commvault",
+      "ats": "greenhouse",
+      "slug": "commvault"
+    },
+    {
+      "name": "Conga",
+      "ats": "greenhouse",
+      "slug": "conga"
+    },
+    {
+      "name": "Onit",
+      "ats": "lever",
+      "slug": "onit"
+    },
+    {
+      "name": "Coupa",
+      "ats": "lever",
+      "slug": "coupa"
+    },
+    {
+      "name": "QAD",
+      "ats": "smartrecruiters",
+      "slug": "QADInc"
+    },
+    {
+      "name": "Nasdaq",
+      "ats": "workday",
+      "host": "nasdaq.wd1.myworkdayjobs.com",
+      "tenant": "nasdaq",
+      "site": "Global_External_Site",
+      "search": "software engineer"
+    },
+    {
+      "name": "Rockwell Automation",
+      "ats": "workday",
+      "host": "rockwellautomation.wd1.myworkdayjobs.com",
+      "tenant": "rockwellautomation",
+      "site": "External_Rockwell_Automation",
+      "search": "software engineer"
+    },
+    {
+      "name": "JioStar",
+      "ats": "workday",
+      "host": "jiostar.wd102.myworkdayjobs.com",
+      "tenant": "jiostar",
+      "site": "JioStar",
+      "search": "software engineer"
+    },
+    {
+      "name": "ISS STOXX",
+      "ats": "workday",
+      "host": "issgovernance.wd1.myworkdayjobs.com",
+      "tenant": "issgovernance",
+      "site": "ISScareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Morningstar",
+      "ats": "workday",
+      "host": "morningstar.wd5.myworkdayjobs.com",
+      "tenant": "morningstar",
+      "site": "morningstar",
+      "search": "software engineer"
+    },
+    {
+      "name": "TSYS (Global Payments)",
+      "ats": "workday",
+      "host": "tsys.wd1.myworkdayjobs.com",
+      "tenant": "tsys",
+      "site": "TSYS",
+      "search": "software engineer"
+    },
+    {
+      "name": "Veradigm",
+      "ats": "workday",
+      "host": "veradigm.wd12.myworkdayjobs.com",
+      "tenant": "veradigm",
+      "site": "VR",
+      "search": "software engineer"
+    },
+    {
+      "name": "Light & Wonder",
+      "ats": "workday",
+      "host": "lnw.wd5.myworkdayjobs.com",
+      "tenant": "lnw",
+      "site": "LightWonderExternalCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "comScore",
+      "ats": "workday",
+      "host": "comscore.wd5.myworkdayjobs.com",
+      "tenant": "comscore",
+      "site": "external",
+      "search": "software engineer"
     }
   ],
   "include_remote": true,
