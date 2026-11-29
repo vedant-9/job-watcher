@@ -2,6 +2,63 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 29 Nov 2026, 06:50 PM IST - 47 new job(s)
+
+### Pune (12)
+
+- **Light & Wonder**: [Back-End Software Engineer](https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Back-End-Software-Engineer_R322945) - Pune - 4+ yrs
+- **Nasdaq**: [Axiom CV Developer](https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/India-Pune/Axiom-CV-Developer_R0026639) - Pune - 3-5 yrs
+- **Onit**: [Software Engineer](https://jobs.lever.co/onit/4d221baf-cbc0-492e-b0dd-af9881762572) - Pune - 3+ yrs
+- **Onit**: [Software Engineer - RoR (Fullstack)](https://jobs.lever.co/onit/8b0dc399-57b8-448b-b66e-5f3c6496de59) - Pune - 2+ yrs
+- **Rockwell Automation**: [IFS Cloud Developer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/India-Bengaluru/Senior-Developer-IFS-Cloud_R26-5159) - Pune / Bengaluru - 3+ yrs
+- **Rockwell Automation**: [Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Software-Engineer_R26-7483) - Pune - 2-5 yrs
+- **Rockwell Automation**: [Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Software-Engineer_R26-7485) - Pune - 2-5 yrs
+- **Rockwell Automation**: [Software Engineer Product Security](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Bengaluru-India/Software-Engineer_R26-5603) - Pune / Bengaluru - 2+ yrs
+- **Veradigm**: [Software Engineer (C++, MFC)](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Software-Engineer--C---_JR10604) - Pune - 2-4 yrs
+- **Onit**: [AI Engineer](https://jobs.lever.co/onit/983d3c5d-55d7-4802-9865-80bf58c68bd4) - Pune - exp not stated
+- **Onit**: [AI Engineer](https://jobs.lever.co/onit/a442529d-7dc7-4f89-963c-0a5f63240a9c) - Pune - exp not stated
+- **Veradigm**: [Web Developer](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Web-Developer_JR11177) - Pune - exp not stated
+
+### Hyderabad / Bengaluru / Mumbai (35)
+
+- **Conga**: [Software Engineer](https://job-boards.greenhouse.io/conga/jobs/5287190007) - Bengaluru - 3-5 yrs
+- **JioStar**: [Senior Machine Learning Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Machine-Learning-Engineer_JR12002) - Bengaluru - 4+ yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer---Backend--Video-Insights-_JR10075) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12383) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12404) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12375) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12454) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12490) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12487) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12615) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer-Live-Streaming_JR10041) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR11953) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12220) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer (DevOps) - Video Insights](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Senior-Software-Development-Engineer--DevOps----Video-Insights_JR10209) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer - Data Engineering (Adtech)](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Senior-Software-Development-Engineer---Data-Engineering--Adtech-_JR10337) - Bengaluru - 4-6 yrs
+- **JioStar**: [Senior Software Development Engineer - FullStack GenAI](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer---FullStack-GenAI_JR12493) - Bengaluru - 4-7 yrs
+- **JioStar**: [Senior Software Development Engineer Test I](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer-Test-I_JR12581) - Bengaluru - 4-7 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12421) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12511) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12574) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12611) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12637) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II--Web----VX_JR10213) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR11940) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12226) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II - Data Engineering](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Software-Development-Engineer-II---Data-Engineering_JR10348) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II - Loyalty](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II---Loyalty_JR12612) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II - Web](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Software-Development-Engineer-II---Web_JR10487) - Bengaluru - 2-4 yrs
+- **JioStar**: [Software Development Engineer II - Web](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Software-Development-Engineer-II---Web_JR10301) - Bengaluru - 2-4 yrs
+- **Nasdaq**: [Specialist- AI Engineering and Automation](https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/India---Bangalore---Karnataka/Specialist--AI-Engineering-and-Automation_R0026900) - Bengaluru - 4-6 yrs
+- **Nasdaq**: [Sr.Analyst - Software Engineering](https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/India---Bangalore---Karnataka/SrAnalyst---Software-Engineering_R0027397) - Bengaluru - 3+ yrs
+- **QAD**: [Progress Developer II ](https://jobs.smartrecruiters.com/QADInc/744000116605667) - Mumbai - 4-8 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12631) - Bengaluru - exp not stated
+- **Light & Wonder**: [Software Engineer](https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/Software-Engineer_R322626) - Bengaluru - exp not stated
+- **Nasdaq**: [Analyst—Information Developer / Technical Writer](https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/India---Mumbai---Maharashtra/Analyst-Information-Developer---Technical-Writer_R0026109) - Mumbai - exp not stated
+
+---
+
 ## 27 Nov 2026, 09:00 PM IST - 37 new job(s)
 
 ### Pune (11)
