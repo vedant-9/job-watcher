@@ -2,6 +2,52 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 30 Nov 2026, 04:36 PM IST - 36 new job(s)
+
+### Pune (23)
+
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005299) - Pune - 2+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005292) - Pune - 2+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004991) - Pune - 3-5 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005276) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005272) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005274) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004943) - Pune - 4-7 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0005244) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004919) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004963) - Pune - 4-6 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004965) - Pune - 4-6 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004971) - Pune - 4-6 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004877) - Pune - 3-7 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004798) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004688) - Pune - 3+ yrs
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005296) - Pune - 2+ yrs
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005297) - Pune - 2+ yrs
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005294) - Pune - 2+ yrs
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005295) - Pune - 2+ yrs
+- **Barclays**: [Automation Software Engineering](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Automation-Software-Engineering_JR-0000124333) - Pune - exp not stated
+- **Barclays**: [Software Engineer - AI](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137678) - Pune - exp not stated
+- **Barclays**: [Software Engineer - AI](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137746) - Pune - exp not stated
+- **Mastercard**: [Job Title Software Engineer II](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Job-Title-Software-Engineer-II_R-291718) - Pune - exp not stated
+
+### Hyderabad / Bengaluru / Mumbai (13)
+
+- **Charles Schwab**: [senior specialist data platform engineering](https://www.schwabjobs.com/job/hyderabad/senior-specialist-data-platform-engineering/33995/98160851600) - Hyderabad - 3-5 yrs
+- **HPE**: [Systems/Software Engineer - (Networking, Linux, C, C++)](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer----Networking--Linux--C--C---_1217653-2) - Bengaluru - 2-4 yrs
+- **LPL Financial**: [Software Engineer II](https://lplfinancial.wd1.myworkdayjobs.com/en-US/India_Ext/job/Hyderabad/Software-Engineer-II_R-053761) - Hyderabad - 2-3 yrs
+- **LPL Financial**: [Software Engineer II](https://lplfinancial.wd1.myworkdayjobs.com/en-US/India_Ext/job/Hyderabad/Software-Engineer-II_R-053764) - Hyderabad - 2-3 yrs
+- **LPL Financial**: [Sr Software Engineer](https://lplfinancial.wd1.myworkdayjobs.com/en-US/India_Ext/job/Hyderabad/Sr-Software-Engineer_R-053756) - Hyderabad - 3+ yrs
+- **LPL Financial**: [Sr Software Engineer Syseng](https://lplfinancial.wd1.myworkdayjobs.com/en-US/India_Ext/job/Hyderabad/Sr-Software-Engineer-Syseng_R-054345) - Hyderabad - 4+ yrs
+- **Medtronic**: [IT Developer](https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Nanakramguda-Hyderabad-India/IT-Developer_R68445) - Hyderabad - 3-7 yrs
+- **Medtronic**: [IT Developer](https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Nanakramguda-Hyderabad-India/IT-Developer_R80091-3) - Hyderabad - 3-5 yrs
+- **Schrodinger**: [Developer Experience Engineer - Hyderabad](https://job-boards.greenhouse.io/schrdinger/jobs/7995528003) - Hyderabad - 3-4 yrs
+- **Schrodinger**: [Senior Software Developer (Backend), LiveDesign - Hyderabad](https://job-boards.greenhouse.io/schrdinger/jobs/7694485003) - Hyderabad - 4-8 yrs
+- **Schrodinger**: [Software Developer - Python, Hyderabad](https://job-boards.greenhouse.io/schrdinger/jobs/7820024003) - Hyderabad - 2-4 yrs
+- **Adobe**: [Software Development Engineer 3](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822) - Bengaluru - exp not stated
+- **New Relic**: [Software Engineer 2](https://job-boards.greenhouse.io/newrelic/jobs/5395056008) - Bengaluru - exp not stated
+
+---
+
 ## 30 Nov 2026, 03:15 AM IST - 1 new job(s)
 
 ### Pune (1)
