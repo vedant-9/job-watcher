@@ -804,6 +804,68 @@
         "Mumbai"
       ],
       "max_pages": 4
+    },
+    {
+      "name": "Cohere Health",
+      "ats": "greenhouse",
+      "slug": "coherehealth"
+    },
+    {
+      "name": "Schrodinger",
+      "ats": "greenhouse",
+      "slug": "schrdinger"
+    },
+    {
+      "name": "LPL Financial",
+      "ats": "workday",
+      "host": "lplfinancial.wd1.myworkdayjobs.com",
+      "tenant": "lplfinancial",
+      "site": "India_Ext",
+      "search": "software engineer"
+    },
+    {
+      "name": "Sanofi",
+      "ats": "workday",
+      "host": "sanofi.wd3.myworkdayjobs.com",
+      "tenant": "sanofi",
+      "site": "SanofiCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Medtronic",
+      "ats": "workday",
+      "host": "medtronic.wd1.myworkdayjobs.com",
+      "tenant": "medtronic",
+      "site": "MedtronicCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "GE Vernova",
+      "ats": "workday",
+      "host": "gevernova.wd5.myworkdayjobs.com",
+      "tenant": "gevernova",
+      "site": "Vernova_ExternalSite",
+      "search": "software engineer"
+    },
+    {
+      "name": "Qualys",
+      "ats": "workday",
+      "host": "qualys.wd5.myworkdayjobs.com",
+      "tenant": "qualys",
+      "site": "Careers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Charles Schwab",
+      "ats": "sitemap_jobs",
+      "host": "www.schwabjobs.com",
+      "cities": [
+        "hyderabad",
+        "bengaluru",
+        "pune",
+        "mumbai"
+      ],
+      "country": "India"
     }
   ],
   "include_remote": true,
