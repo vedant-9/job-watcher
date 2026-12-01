@@ -2,6 +2,20 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 01 Dec 2026, 01:08 PM IST - 4 new job(s)
+
+### Pune (1)
+
+- **Barclays**: [Java Developer](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Java-Developer_JR-0000123684) - Pune - exp not stated
+
+### Hyderabad / Bengaluru / Mumbai (3)
+
+- **Adobe**: [Software Development Engineer 2](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Software-Development-Engineer-2_R173659) - Bengaluru - 4-7 yrs
+- **Lloyds Banking Group**: [Software Engineer ||](https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer---_160875) - Hyderabad - 3-5 yrs
+- **Zscaler**: [Senior Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5298643007) - Bengaluru - 3+ yrs
+
+---
+
 ## 01 Dec 2026, 10:36 AM IST - 4 new job(s)
 
 ### Pune (4)
