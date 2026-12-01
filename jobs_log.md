@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 01 Dec 2026, 10:10 PM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Entrata**: [Software Engineer - (PHP, Node.js & React)](https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91) - Pune - exp not stated
+
+---
+
 ## 01 Dec 2026, 06:09 PM IST - 7 new job(s)
 
 ### Pune (4)
