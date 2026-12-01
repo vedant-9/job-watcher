@@ -2,6 +2,23 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 01 Dec 2026, 06:09 PM IST - 7 new job(s)
+
+### Pune (4)
+
+- **TSYS (Global Payments)**: [Software Engineer](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Software-Engineer_R0077778) - Pune - 3+ yrs
+- **Commvault**: [Software Engineer (Python)](https://job-boards.greenhouse.io/commvault/jobs/5440365008) - Pune / Bengaluru - exp not stated
+- **Deutsche Bank**: [Full Stack Engineer, AVP](https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457571) - Pune - exp not stated
+- **Deutsche Bank**: [Full Stack Engineer, AVP](https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Full-Stack-Engineer--AVP_R0457549) - Pune - exp not stated
+
+### Hyderabad / Bengaluru / Mumbai (3)
+
+- **Lloyds Banking Group**: [Machine Learning & AI Engineer](https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Machine-Learning---AI-Engineer_167558) - Hyderabad - 3-5 yrs
+- **Lloyds Banking Group**: [Software Engineer II](https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer-II_167556) - Hyderabad - 3-5 yrs
+- **PhonePe**: [Software Engineer (3 to 5 Years) - SRE Tools](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007130) - Bengaluru - 3-5 yrs
+
+---
+
 ## 01 Dec 2026, 01:08 PM IST - 4 new job(s)
 
 ### Pune (1)
