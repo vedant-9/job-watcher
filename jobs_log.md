@@ -2,6 +2,17 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 01 Dec 2026, 10:36 AM IST - 4 new job(s)
+
+### Pune (4)
+
+- **DoorDash India**: [Software Engineer, Backend](https://job-boards.greenhouse.io/doordashindia/jobs/8430119) - Pune - 3+ yrs
+- **Barclays**: [Software Engineer (Full Stack) - AI](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--Full-Stack----AI_JR-0000137659) - Pune - exp not stated
+- **Barclays**: [Software Engineer (Full Stack) - AI](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--Full-Stack----AI_JR-0000137645) - Pune - exp not stated
+- **Barclays**: [Software Engineer - AI](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131322) - Pune - exp not stated
+
+---
+
 ## 30 Nov 2026, 04:36 PM IST - 36 new job(s)
 
 ### Pune (23)
