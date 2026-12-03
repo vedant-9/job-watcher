@@ -164,13 +164,37 @@ def write_status(errors, n_new):
 
 
 # ---------- Pipeline ----------
+SOURCE_TIMEOUT = 150      # seconds: hard limit for one company's whole read
+RUN_BUDGET = 1260         # seconds (21 min): stop starting new sources after this, so the run always finishes
+
+
+def _with_timeout(fn, seconds, *args):
+    """Run fn(*args) in a helper thread; give up after `seconds` so one stuck site cannot freeze the run."""
+    import threading
+    box = {}
+
+    def work():
+        try:
+            box["ok"] = fn(*args)
+        except Exception as e:
+            box["err"] = e
+    t = threading.Thread(target=work, daemon=True)
+    t.start()
+    t.join(seconds)
+    if t.is_alive():
+        raise TimeoutError(f"no answer within {seconds}s (site stuck or very slow)")
+    if "err" in box:
+        raise box["err"]
+    return box["ok"]
+
+
 def _read_source(c, cfg):
     """Read one company. Returns (jobs, None) or (None, error_text)."""
     fn = FETCHERS.get(c["ats"])
     if not fn:
         return None, f"source module '{c['ats']}' unavailable: {IMPORT_ERRORS.get(c['ats'], 'unknown type')}"
     try:
-        return fn(c), None
+        return _with_timeout(fn, SOURCE_TIMEOUT, c), None
     except Exception as e:
         return None, f"{type(e).__name__}: {e}"
 
@@ -179,15 +203,19 @@ def collect(cfg, verbose=True):
     results, errors, secs = [], {}, {}
     todo = [c for c in cfg["companies"] if c.get("enabled", True) is not False]
     raw = {}
+    start = time.time()
     for c in todo:
         t0 = time.time()
-        jobs, err = _read_source(c, cfg)
+        if t0 - start > RUN_BUDGET:
+            jobs, err = None, "skipped: run time budget used up before this source (it will be read next run)"
+        else:
+            jobs, err = _read_source(c, cfg)
         secs[c["name"]] = time.time() - t0
         if err:
             errors[c["name"]] = err
         else:
             raw[c["name"]] = jobs
-    if errors:   # second pass: give throttled sources a cooldown and one more go
+    if errors and time.time() - start < RUN_BUDGET - 120:   # second pass: give throttled sources a cooldown and one more go
         print(f"[retry] {len(errors)} source(s) failed; retrying once after a short pause: {', '.join(errors)}")
         time.sleep(25)
         for c in todo:
@@ -227,7 +255,7 @@ def evaluate(job, cfg):
     desc, extra_loc = job.get("desc"), None
     if desc is None:
         try:
-            desc, extra_loc = fetch_detail(job["cfg"], job)
+            desc, extra_loc = _with_timeout(fetch_detail, 60, job["cfg"], job)
         except Exception as e:
             desc = ""
             print(f"[warn] detail fetch failed for {job['company']} {job['title']}: {e}", file=sys.stderr)
