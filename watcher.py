@@ -204,12 +204,17 @@ def collect(cfg, verbose=True):
     todo = [c for c in cfg["companies"] if c.get("enabled", True) is not False]
     raw = {}
     start = time.time()
+    wd_429 = 0
     for c in todo:
         t0 = time.time()
         if t0 - start > RUN_BUDGET:
             jobs, err = None, "skipped: run time budget used up before this source (it will be read next run)"
+        elif c["ats"] == "workday" and wd_429 >= 3:
+            jobs, err = None, "skipped: Workday is rate-limiting this run (HTTP 429), will retry next run"
         else:
             jobs, err = _read_source(c, cfg)
+            if c["ats"] == "workday":
+                wd_429 = wd_429 + 1 if err and "429" in err else (0 if not err else wd_429)
         secs[c["name"]] = time.time() - t0
         if err:
             errors[c["name"]] = err
@@ -219,7 +224,7 @@ def collect(cfg, verbose=True):
         print(f"[retry] {len(errors)} source(s) failed; retrying once after a short pause: {', '.join(errors)}")
         time.sleep(25)
         for c in todo:
-            if c["name"] not in errors or re.match(r"HTTPError: HTTP Error 40[0-8]", errors[c["name"]]):
+            if c["name"] not in errors or errors[c["name"]].startswith("skipped") or "429" in errors[c["name"]] or re.match(r"HTTPError: HTTP Error 40[0-8]", errors[c["name"]]):
                 continue   # permanent errors (404, 403, ...) will not change on a second try
             t0 = time.time()
             jobs, err = _read_source(c, cfg)
