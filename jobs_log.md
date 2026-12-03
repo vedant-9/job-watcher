@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 03 Dec 2026, 06:07 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Sarvam AI**: [Backend Engineer - API Team](https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b) - Bengaluru - exp not stated
+
+### Multiple locations (check) (1)
+
+- **Salesforce**: [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR363437) - Multiple locations (check) - exp not stated
+
+---
+
 ## 03 Dec 2026, 01:29 PM IST - 4 new job(s)
 
 ### Pune (1)

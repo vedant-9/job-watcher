@@ -1,170 +1,170 @@
 # Watcher status
 
-Last run: 03 Dec 2026, 01:29 PM IST
+Last run: 03 Dec 2026, 06:07 PM IST
 Sources read OK: 68
 Sources failing: 44
-New matching jobs this run: 4
+New matching jobs this run: 2
 
 ## Failing sources
 
 - **Adobe**: HTTPError: HTTP Error 429: HTTP 429 from adobe.wd5.myworkdayjobs.com; 4 tries
-- **Salesforce**: HTTPError: HTTP Error 429: HTTP 429 from salesforce.wd12.myworkdayjobs.com; 4 tries
 - **Mastercard**: HTTPError: HTTP Error 429: HTTP 429 from mastercard.wd1.myworkdayjobs.com; 4 tries
 - **Autodesk**: HTTPError: HTTP Error 429: HTTP 429 from autodesk.wd1.myworkdayjobs.com; 4 tries
 - **NVIDIA**: HTTPError: HTTP Error 429: HTTP 429 from nvidia.wd5.myworkdayjobs.com; 4 tries
-- **Broadcom (VMware)**: HTTPError: HTTP Error 429: HTTP 429 from broadcom.wd1.myworkdayjobs.com; 4 tries
-- **Red Hat**: HTTPError: HTTP Error 429: HTTP 429 from redhat.wd5.myworkdayjobs.com; 4 tries
-- **Intel**: HTTPError: HTTP Error 429: HTTP 429 from intel.wd1.myworkdayjobs.com; 4 tries
-- **Fiserv**: HTTPError: HTTP Error 429: HTTP 429 from fiserv.wd5.myworkdayjobs.com; 4 tries
-- **FIS**: HTTPError: HTTP Error 429: HTTP 429 from fis.wd5.myworkdayjobs.com; 4 tries
-- **CrowdStrike**: HTTPError: HTTP Error 429: HTTP 429 from crowdstrike.wd5.myworkdayjobs.com; 4 tries
-- **Workday**: HTTPError: HTTP Error 429: HTTP 429 from workday.wd5.myworkdayjobs.com; 4 tries
-- **BlackRock**: HTTPError: HTTP Error 429: HTTP 429 from blackrock.wd1.myworkdayjobs.com; 4 tries
-- **Target**: HTTPError: HTTP Error 429: HTTP 429 from target.wd5.myworkdayjobs.com; 4 tries
-- **HPE**: HTTPError: HTTP Error 429: HTTP 429 from hpe.wd5.myworkdayjobs.com; 4 tries
-- **Wells Fargo**: HTTPError: HTTP Error 429: HTTP 429 from wf.wd1.myworkdayjobs.com; 4 tries
-- **Deutsche Bank**: HTTPError: HTTP Error 429: HTTP 429 from db.wd3.myworkdayjobs.com; 4 tries
-- **BP**: HTTPError: HTTP Error 429: HTTP 429 from bpinternational.wd3.myworkdayjobs.com; 4 tries
-- **Worldpay**: HTTPError: HTTP Error 429: HTTP 429 from worldpay.wd5.myworkdayjobs.com; 4 tries
-- **Barclays**: HTTPError: HTTP Error 429: HTTP 429 from barclays.wd3.myworkdayjobs.com; 4 tries
-- **Visa**: HTTPError: HTTP Error 429: HTTP 429 from visa.wd5.myworkdayjobs.com; 4 tries
-- **Northern Trust**: HTTPError: HTTP Error 429: HTTP 429 from ntrs.wd1.myworkdayjobs.com; 4 tries
-- **Omnissa**: HTTPError: HTTP Error 429: HTTP 429 from omnissa.wd501.myworkdayjobs.com; 4 tries
-- **Lloyds Banking Group**: HTTPError: HTTP Error 429: HTTP 429 from lbg.wd3.myworkdayjobs.com; 4 tries
-- **The Hartford**: HTTPError: HTTP Error 429: HTTP 429 from thehartford.wd5.myworkdayjobs.com; 4 tries
-- **Vanguard**: HTTPError: HTTP Error 429: HTTP 429 from vanguard.wd5.myworkdayjobs.com; 4 tries
-- **Nationwide India**: HTTPError: HTTP Error 429: HTTP 429 from nationwide.wd1.myworkdayjobs.com; 4 tries
-- **Roche**: HTTPError: HTTP Error 429: HTTP 429 from roche.wd3.myworkdayjobs.com; 4 tries
-- **Micron**: HTTPError: HTTP Error 429: HTTP 429 from micron.wd1.myworkdayjobs.com; 4 tries
-- **Rockwell Automation**: HTTPError: HTTP Error 429: HTTP 429 from rockwellautomation.wd1.myworkdayjobs.com; 4 tries
-- **Morningstar**: HTTPError: HTTP Error 429: HTTP 429 from morningstar.wd5.myworkdayjobs.com; 4 tries
-- **TSYS (Global Payments)**: HTTPError: HTTP Error 429: HTTP 429 from tsys.wd1.myworkdayjobs.com; 4 tries
-- **Veradigm**: HTTPError: HTTP Error 429: HTTP 429 from veradigm.wd12.myworkdayjobs.com; 4 tries
-- **Light & Wonder**: HTTPError: HTTP Error 429: HTTP 429 from lnw.wd5.myworkdayjobs.com; 4 tries
-- **comScore**: HTTPError: HTTP Error 429: HTTP 429 from comscore.wd5.myworkdayjobs.com; 4 tries
-- **Citi**: skipped: run time budget used up before this source (it will be read next run)
-- **Cohere Health**: skipped: run time budget used up before this source (it will be read next run)
-- **Schrodinger**: skipped: run time budget used up before this source (it will be read next run)
-- **LPL Financial**: skipped: run time budget used up before this source (it will be read next run)
-- **Sanofi**: skipped: run time budget used up before this source (it will be read next run)
-- **Medtronic**: skipped: run time budget used up before this source (it will be read next run)
-- **GE Vernova**: skipped: run time budget used up before this source (it will be read next run)
-- **Qualys**: skipped: run time budget used up before this source (it will be read next run)
-- **Charles Schwab**: skipped: run time budget used up before this source (it will be read next run)
+- **Broadcom (VMware)**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Red Hat**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Intel**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Fiserv**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **FIS**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **CrowdStrike**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Workday**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **BlackRock**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Target**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **HPE**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Wells Fargo**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Deutsche Bank**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **BP**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Worldpay**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Barclays**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Visa**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Northern Trust**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **State Street**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Omnissa**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Lloyds Banking Group**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **The Hartford**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Vanguard**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Nationwide India**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Duck Creek**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Roche**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Micron**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Nasdaq**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Rockwell Automation**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **JioStar**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **ISS STOXX**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Morningstar**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **TSYS (Global Payments)**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Veradigm**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Light & Wonder**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **comScore**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **LPL Financial**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Sanofi**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Medtronic**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **GE Vernova**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
+- **Qualys**: skipped: Workday is rate-limiting this run (HTTP 429), will retry next run
 
 ## All sources (this run)
 
 | Company | Type | Result | Listed | Match | Secs |
 |---|---|---|---|---|---|
-| Adobe | workday | FAIL | - | - | 28.5 |
-| Autodesk | workday | FAIL | - | - | 28.5 |
-| Barclays | workday | FAIL | - | - | 32.5 |
-| BlackRock | workday | FAIL | - | - | 28.5 |
-| BP | workday | FAIL | - | - | 29.6 |
-| Broadcom (VMware) | workday | FAIL | - | - | 28.5 |
-| Charles Schwab | sitemap_jobs | FAIL | - | - | 0.0 |
-| Citi | eightfold_pcsx | FAIL | - | - | 0.0 |
-| Cohere Health | greenhouse | FAIL | - | - | 0.0 |
-| comScore | workday | FAIL | - | - | 28.5 |
-| CrowdStrike | workday | FAIL | - | - | 30.7 |
-| Deutsche Bank | workday | FAIL | - | - | 29.5 |
-| FIS | workday | FAIL | - | - | 28.5 |
-| Fiserv | workday | FAIL | - | - | 28.5 |
+| Adobe | workday | FAIL | - | - | 28.6 |
+| Autodesk | workday | FAIL | - | - | 98.4 |
+| Barclays | workday | FAIL | - | - | 0.0 |
+| BlackRock | workday | FAIL | - | - | 0.0 |
+| BP | workday | FAIL | - | - | 0.0 |
+| Broadcom (VMware) | workday | FAIL | - | - | 0.0 |
+| comScore | workday | FAIL | - | - | 0.0 |
+| CrowdStrike | workday | FAIL | - | - | 0.0 |
+| Deutsche Bank | workday | FAIL | - | - | 0.0 |
+| Duck Creek | workday | FAIL | - | - | 0.0 |
+| FIS | workday | FAIL | - | - | 0.0 |
+| Fiserv | workday | FAIL | - | - | 0.0 |
 | GE Vernova | workday | FAIL | - | - | 0.0 |
-| HPE | workday | FAIL | - | - | 28.5 |
-| Intel | workday | FAIL | - | - | 28.5 |
-| Light & Wonder | workday | FAIL | - | - | 28.5 |
-| Lloyds Banking Group | workday | FAIL | - | - | 43.7 |
+| HPE | workday | FAIL | - | - | 0.0 |
+| Intel | workday | FAIL | - | - | 0.0 |
+| ISS STOXX | workday | FAIL | - | - | 0.0 |
+| JioStar | workday | FAIL | - | - | 0.0 |
+| Light & Wonder | workday | FAIL | - | - | 0.0 |
+| Lloyds Banking Group | workday | FAIL | - | - | 0.0 |
 | LPL Financial | workday | FAIL | - | - | 0.0 |
-| Mastercard | workday | FAIL | - | - | 28.5 |
+| Mastercard | workday | FAIL | - | - | 42.3 |
 | Medtronic | workday | FAIL | - | - | 0.0 |
-| Micron | workday | FAIL | - | - | 28.5 |
-| Morningstar | workday | FAIL | - | - | 28.5 |
-| Nationwide India | workday | FAIL | - | - | 28.5 |
-| Northern Trust | workday | FAIL | - | - | 28.6 |
-| NVIDIA | workday | FAIL | - | - | 28.5 |
-| Omnissa | workday | FAIL | - | - | 41.2 |
+| Micron | workday | FAIL | - | - | 0.0 |
+| Morningstar | workday | FAIL | - | - | 0.0 |
+| Nasdaq | workday | FAIL | - | - | 0.0 |
+| Nationwide India | workday | FAIL | - | - | 0.0 |
+| Northern Trust | workday | FAIL | - | - | 0.0 |
+| NVIDIA | workday | FAIL | - | - | 49.8 |
+| Omnissa | workday | FAIL | - | - | 0.0 |
 | Qualys | workday | FAIL | - | - | 0.0 |
-| Red Hat | workday | FAIL | - | - | 28.5 |
-| Roche | workday | FAIL | - | - | 29.6 |
-| Rockwell Automation | workday | FAIL | - | - | 29.8 |
-| Salesforce | workday | FAIL | - | - | 28.5 |
+| Red Hat | workday | FAIL | - | - | 0.0 |
+| Roche | workday | FAIL | - | - | 0.0 |
+| Rockwell Automation | workday | FAIL | - | - | 0.0 |
 | Sanofi | workday | FAIL | - | - | 0.0 |
-| Schrodinger | greenhouse | FAIL | - | - | 0.0 |
-| Target | workday | FAIL | - | - | 28.5 |
-| The Hartford | workday | FAIL | - | - | 41.7 |
-| TSYS (Global Payments) | workday | FAIL | - | - | 63.0 |
-| Vanguard | workday | FAIL | - | - | 28.5 |
-| Veradigm | workday | FAIL | - | - | 70.2 |
-| Visa | workday | FAIL | - | - | 28.5 |
-| Wells Fargo | workday | FAIL | - | - | 28.5 |
-| Workday | workday | FAIL | - | - | 28.5 |
-| Worldpay | workday | FAIL | - | - | 28.5 |
-| 6sense | greenhouse | OK | 37 | 3 | 0.5 |
-| Addepar | greenhouse | OK | 116 | 4 | 0.1 |
-| Airbnb | greenhouse | OK | 189 | 1 | 0.6 |
+| State Street | workday | FAIL | - | - | 0.0 |
+| Target | workday | FAIL | - | - | 0.0 |
+| The Hartford | workday | FAIL | - | - | 0.0 |
+| TSYS (Global Payments) | workday | FAIL | - | - | 0.0 |
+| Vanguard | workday | FAIL | - | - | 0.0 |
+| Veradigm | workday | FAIL | - | - | 0.0 |
+| Visa | workday | FAIL | - | - | 0.0 |
+| Wells Fargo | workday | FAIL | - | - | 0.0 |
+| Workday | workday | FAIL | - | - | 0.0 |
+| Worldpay | workday | FAIL | - | - | 0.0 |
+| 6sense | greenhouse | OK | 37 | 3 | 0.6 |
+| Addepar | greenhouse | OK | 116 | 4 | 0.3 |
+| Airbnb | greenhouse | OK | 188 | 1 | 0.6 |
 | Anaplan | greenhouse | OK | 134 | 0 | 0.6 |
-| Anthropic | greenhouse | OK | 644 | 4 | 0.6 |
-| Apple | apple | OK | 107 | 23 | 8.9 |
-| Arcesium | greenhouse | OK | 43 | 1 | 0.0 |
-| Arista | smartrecruiters | OK | 24 | 6 | 0.2 |
-| Atlassian | atlassian | OK | 220 | 14 | 0.2 |
-| Cloudflare | greenhouse | OK | 551 | 0 | 0.6 |
+| Anthropic | greenhouse | OK | 647 | 4 | 0.6 |
+| Apple | apple | OK | 107 | 24 | 8.2 |
+| Arcesium | greenhouse | OK | 43 | 1 | 0.5 |
+| Arista | smartrecruiters | OK | 24 | 6 | 0.3 |
+| Atlassian | atlassian | OK | 220 | 14 | 0.3 |
+| Charles Schwab | sitemap_jobs | OK | 12 | 0 | 0.3 |
+| Citi | eightfold_pcsx | OK | 45 | 6 | 3.8 |
+| Cloudflare | greenhouse | OK | 550 | 0 | 0.6 |
+| Cohere Health | greenhouse | OK | 54 | 1 | 0.1 |
 | Coinbase | greenhouse | OK | 258 | 39 | 0.6 |
-| Commvault | greenhouse | OK | 55 | 0 | 0.0 |
+| Commvault | greenhouse | OK | 55 | 0 | 0.1 |
 | Conga | greenhouse | OK | 42 | 3 | 0.6 |
-| Coupa | lever | OK | 37 | 0 | 3.0 |
-| CRED | lever | OK | 12 | 0 | 0.4 |
-| Databricks | greenhouse | OK | 879 | 11 | 0.6 |
+| Coupa | lever | OK | 39 | 1 | 0.4 |
+| CRED | lever | OK | 12 | 0 | 1.1 |
+| Databricks | greenhouse | OK | 871 | 11 | 0.6 |
 | Datadog | greenhouse | OK | 387 | 0 | 0.6 |
-| DeepIntent | greenhouse | OK | 24 | 4 | 0.0 |
-| DigitalOcean | greenhouse | OK | 119 | 2 | 0.0 |
+| DeepIntent | greenhouse | OK | 24 | 4 | 0.1 |
+| DigitalOcean | greenhouse | OK | 119 | 2 | 0.1 |
 | DoorDash India | greenhouse | OK | 14 | 5 | 0.1 |
-| Druva | greenhouse | OK | 17 | 0 | 0.0 |
-| Duck Creek | workday | OK | 22 | 0 | 31.9 |
-| Elastic | greenhouse | OK | 366 | 0 | 0.6 |
-| Entrata | lever | OK | 30 | 6 | 0.6 |
-| Extreme Networks | lever | OK | 70 | 0 | 0.6 |
-| Fanatics Commerce | greenhouse | OK | 208 | 2 | 0.6 |
+| Druva | greenhouse | OK | 16 | 0 | 0.2 |
+| Elastic | greenhouse | OK | 364 | 0 | 0.6 |
+| Entrata | lever | OK | 30 | 6 | 8.7 |
+| Extreme Networks | lever | OK | 70 | 0 | 0.2 |
+| Fanatics Commerce | greenhouse | OK | 206 | 2 | 0.6 |
 | Figma | greenhouse | OK | 136 | 0 | 0.6 |
 | GHX | greenhouse | OK | 35 | 3 | 0.6 |
-| GitLab | greenhouse | OK | 242 | 21 | 0.6 |
-| Glean | greenhouse | OK | 113 | 3 | 0.0 |
+| GitLab | greenhouse | OK | 242 | 21 | 0.5 |
+| Glean | greenhouse | OK | 113 | 3 | 0.7 |
 | GoDaddy | greenhouse | OK | 25 | 0 | 0.6 |
-| Groww | greenhouse | OK | 9 | 0 | 0.6 |
-| InMobi | greenhouse | OK | 64 | 2 | 0.6 |
-| ISS STOXX | workday | OK | 6 | 1 | 19.4 |
-| JioStar | workday | OK | 89 | 37 | 14.9 |
-| Kaseya | greenhouse | OK | 86 | 4 | 0.0 |
+| Groww | greenhouse | OK | 9 | 0 | 0.5 |
+| InMobi | greenhouse | OK | 66 | 2 | 0.6 |
+| Kaseya | greenhouse | OK | 87 | 5 | 0.1 |
 | LinkedIn | smartrecruiters | OK | 48 | 4 | 0.2 |
-| Meesho | lever | OK | 64 | 3 | 0.8 |
-| Mindtickle | lever | OK | 17 | 1 | 0.5 |
-| MongoDB | greenhouse | OK | 426 | 0 | 0.6 |
+| Meesho | lever | OK | 63 | 2 | 0.7 |
+| Mindtickle | lever | OK | 17 | 1 | 0.1 |
+| MongoDB | greenhouse | OK | 432 | 0 | 0.6 |
 | Motive | greenhouse | OK | 191 | 3 | 0.6 |
-| Nasdaq | workday | OK | 80 | 13 | 12.0 |
 | Netskope | greenhouse | OK | 128 | 1 | 0.6 |
 | New Relic | greenhouse | OK | 41 | 1 | 0.6 |
-| NielsenIQ | smartrecruiters | OK | 85 | 1 | 0.8 |
-| Notion | ashby | OK | 178 | 1 | 0.0 |
-| Okta | greenhouse | OK | 363 | 12 | 0.6 |
-| Onit | lever | OK | 21 | 6 | 0.6 |
-| PhonePe | smartrecruiters | OK | 172 | 12 | 1.2 |
+| NielsenIQ | smartrecruiters | OK | 84 | 0 | 0.6 |
+| Notion | ashby | OK | 178 | 1 | 0.1 |
+| Okta | greenhouse | OK | 364 | 13 | 0.6 |
+| Onit | lever | OK | 20 | 6 | 18.0 |
+| PhonePe | smartrecruiters | OK | 177 | 12 | 1.0 |
 | PubMatic | greenhouse | OK | 84 | 6 | 0.6 |
-| Pure Storage | greenhouse | OK | 422 | 22 | 0.6 |
-| QAD | smartrecruiters | OK | 51 | 2 | 0.2 |
-| Razorpay | greenhouse | OK | 20 | 0 | 0.0 |
+| Pure Storage | greenhouse | OK | 423 | 23 | 0.6 |
+| QAD | smartrecruiters | OK | 52 | 2 | 0.3 |
+| Razorpay | greenhouse | OK | 19 | 0 | 0.5 |
 | Redwood Software | greenhouse | OK | 41 | 2 | 0.6 |
-| Rubrik | greenhouse | OK | 229 | 11 | 0.1 |
-| Samsara | greenhouse | OK | 298 | 12 | 0.6 |
-| Sarvam AI | ashby | OK | 45 | 6 | 0.0 |
-| Scopely | greenhouse | OK | 164 | 0 | 0.6 |
+| Rubrik | greenhouse | OK | 229 | 11 | 0.3 |
+| Salesforce | workday | OK | 101 | 5 | 57.2 |
+| Samsara | greenhouse | OK | 297 | 12 | 0.6 |
+| Sarvam AI | ashby | OK | 47 | 7 | 0.0 |
+| Schrodinger | greenhouse | OK | 38 | 3 | 0.5 |
+| Scopely | greenhouse | OK | 165 | 0 | 0.6 |
 | ServiceNow | smartrecruiters | OK | 76 | 4 | 0.5 |
-| State Street | workday | OK | 94 | 5 | 21.5 |
-| Stripe | greenhouse | OK | 760 | 9 | 0.6 |
+| Stripe | greenhouse | OK | 759 | 9 | 0.6 |
 | Supabase | ashby | OK | 82 | 22 | 0.6 |
-| Telnyx | greenhouse | OK | 57 | 2 | 0.6 |
-| Toast | greenhouse | OK | 282 | 8 | 0.6 |
-| Twilio | greenhouse | OK | 109 | 10 | 0.6 |
-| Veeva | lever | OK | 882 | 3 | 1.5 |
+| Telnyx | greenhouse | OK | 58 | 2 | 0.6 |
+| Toast | greenhouse | OK | 281 | 7 | 0.6 |
+| Twilio | greenhouse | OK | 108 | 10 | 0.6 |
+| Veeva | lever | OK | 881 | 3 | 1.2 |
 | Yugabyte | greenhouse | OK | 19 | 1 | 0.6 |
-| Zscaler | greenhouse | OK | 374 | 7 | 0.5 |
+| Zscaler | greenhouse | OK | 375 | 7 | 0.5 |
