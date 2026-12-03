@@ -2,6 +2,20 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 03 Dec 2026, 01:29 PM IST - 4 new job(s)
+
+### Pune (1)
+
+- **NielsenIQ**: [Software Engineer - Fullstack (Java AND React)](https://jobs.smartrecruiters.com/NielsenIQ/744000164726999) - Pune - 3-5 yrs
+
+### Hyderabad / Bengaluru / Mumbai (3)
+
+- **JioStar**: [Software Development Engineer II - FullStack GenAI](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II---FullStack-GenAI_JR12582) - Bengaluru - 2-4 yrs
+- **LinkedIn**: [Software Engineer - Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) - Bengaluru - 2+ yrs
+- **Pure Storage**: [Member of Technical Staff](https://job-boards.greenhouse.io/purestorage/jobs/8336344) - Bengaluru - exp not stated
+
+---
+
 ## 01 Dec 2026, 10:10 PM IST - 1 new job(s)
 
 ### Pune (1)
