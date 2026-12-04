@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 04 Dec 2026, 06:03 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **New Relic**: [Software Engineer 1](https://job-boards.greenhouse.io/newrelic/jobs/5467941008) - Hyderabad - exp not stated
+
+---
+
 ## 04 Dec 2026, 01:03 PM IST - 4 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (4)
