@@ -15,10 +15,10 @@ def fetch(c):
     base = c.get("search", "software engineer")
     searches = c.get("searches") or [base] + [f"{base} {city}" for city in WD_CITIES]
     out, seen_ids, limit = [], set(), 20
-    for q in searches:
+    for i, q in enumerate(searches):
         offset = 0
-        while offset < c.get("max_results", 80):
-            time.sleep(0.4)   # be gentle: Workday throttles bursts
+        cap = c.get("max_results", 60) if (i == 0 or c.get("searches")) else limit   # city searches: first page only
+        while offset < cap:
             d = http_json(api, {"appliedFacets": {}, "limit": limit, "offset": offset, "searchText": q})
             posts = d.get("jobPostings", [])
             if not posts:
