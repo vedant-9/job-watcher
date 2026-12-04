@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 04 Dec 2026, 10:06 PM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Commvault**: [AI Engineer](https://job-boards.greenhouse.io/commvault/jobs/5491491008) - Pune / Bengaluru - 2+ yrs
+
+---
+
 ## 04 Dec 2026, 06:03 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
