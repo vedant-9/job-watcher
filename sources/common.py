@@ -12,6 +12,7 @@ UA = "Mozilla/5.0 (job-watcher personal script)"
 
 _last_hit = {}          # host -> time of last request (polite pacing per host)
 MIN_GAP = 0.6           # seconds between requests to the same host
+WORKDAY_GAP = 1.5       # Workday limits by IP across ALL its tenants, so one shared, slower pace for every myworkdayjobs.com host
 
 
 class BadReply(ValueError):
@@ -20,10 +21,11 @@ class BadReply(ValueError):
 
 def _pace(url):
     host = urllib.parse.urlparse(url).netloc
-    wait = _last_hit.get(host, 0) + MIN_GAP - time.time()
+    key, gap = (("workday", WORKDAY_GAP) if host.endswith("myworkdayjobs.com") else (host, MIN_GAP))
+    wait = _last_hit.get(key, 0) + gap - time.time()
     if wait > 0:
         time.sleep(wait)
-    _last_hit[host] = time.time()
+    _last_hit[key] = time.time()
 
 
 def _snip(raw):
@@ -53,8 +55,9 @@ def _request(url, headers, body, timeout, tries, as_json):
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504):
                 raise
-            why = f"HTTP {e.code}"
-            last = urllib.error.HTTPError(url, e.code, f"HTTP {e.code} from {host}; {attempt + 1} tries", e.headers, None)
+            ra = e.headers.get("Retry-After") if e.headers else None
+            why = f"HTTP {e.code}" + (f", Retry-After {ra}s" if ra else "")
+            last = urllib.error.HTTPError(url, e.code, f"HTTP {e.code} from {host}; {attempt + 1} tries" + (f"; server said retry after {ra}s" if ra else ""), e.headers, None)
         except (urllib.error.URLError, TimeoutError) as e:
             why = type(e).__name__
             last = type(e)(f"{e} (host {host}); {attempt + 1} tries") if isinstance(e, TimeoutError) else e
