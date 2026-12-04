@@ -2,6 +2,17 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 04 Dec 2026, 01:03 PM IST - 4 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (4)
+
+- **Pure Storage**: [Member of Technical Staff, Flash Blade (File Data Services)](https://job-boards.greenhouse.io/purestorage/jobs/8438517) - Bengaluru - 3+ yrs
+- **Pure Storage**: [Member of Technical Staff, Flash Blade (File Protocols) ](https://job-boards.greenhouse.io/purestorage/jobs/8437264) - Bengaluru - 3+ yrs
+- **Rubrik**: [Software Engineer - Enterprise Apps](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) - Bengaluru - 2+ yrs
+- **Pure Storage**: [Member of Technical Staff - Site Reliability Engineering](https://job-boards.greenhouse.io/purestorage/jobs/8324417) - Bengaluru - exp not stated
+
+---
+
 ## 03 Dec 2026, 06:07 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
