@@ -203,13 +203,15 @@ def collect(cfg, verbose=True):
     results, errors, secs = [], {}, {}
     todo = [c for c in cfg["companies"] if c.get("enabled", True) is not False]
     raw = {}
+    import random
+    random.shuffle(todo)   # Workday throttles in bursts; a new order each run gives every company a turn over a day
     start = time.time()
     wd_429 = 0
     for c in todo:
         t0 = time.time()
         if t0 - start > RUN_BUDGET:
             jobs, err = None, "skipped: run time budget used up before this source (it will be read next run)"
-        elif c["ats"] == "workday" and wd_429 >= 3:
+        elif c["ats"] == "workday" and wd_429 >= 6:
             jobs, err = None, "skipped: Workday is rate-limiting this run (HTTP 429), will retry next run"
         else:
             jobs, err = _read_source(c, cfg)
