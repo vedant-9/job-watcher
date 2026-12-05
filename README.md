@@ -1,6 +1,6 @@
 # Job watcher
 
-Checks company job boards twice a day (8 AM and 8 PM IST; GitHub can start runs a few hours late) and
+Checks company job boards a few times a day (GitHub's own timer is unreliable, so an external trigger such as cron-job.org calls the workflow on time) and
 reports only NEW openings that are:
 
 - in India: Pune first, then Hyderabad / Bengaluru / Mumbai, or "Remote (India)". A plain "Remote" role is
@@ -35,7 +35,7 @@ alerts and referrals.
 ## Files
 
 - `watcher.py`: the main flow (config, state, log, status)
-- `sources/`: one small file per kind of career site (`greenhouse.py`, `workday.py`, `apple.py`, ...).
+- `sources/`: one small file per kind of career site (`greenhouse.py`, `workday.py`, `eightfold_pcsx.py`, `sitemap_jobs.py`, `apple.py`, ...).
   If one site type breaks, fix or replace only that file; the others keep working
 - `filters.py`: location, title and experience rules
 - `notifier.py`: Telegram / email sending
@@ -85,3 +85,19 @@ marks its own companies as failing.
 The status message lists each failing source with its error. A source that fails never marks jobs as seen,
 so nothing is lost. Common causes: a wrong board name in `config.json` (fix it or set `"enabled": false`),
 or a site that blocks automated requests (HTTP 403; leave it off and use that company's own alerts).
+
+
+## Reliability notes (added Dec 2026)
+
+- **Time limits:** one company gets at most 150 s, and the whole run stops starting new companies after about
+  21 min, so a stuck site can never freeze the run. Skipped or failed companies are listed in `status.md` and
+  never mark jobs as seen; they are tried again next run.
+- **Workday throttling (HTTP 429):** Workday limits requests per IP across all its companies, and GitHub's
+  shared IPs can get blocked for days. All Workday requests share one pace (1.5 s), each company needs at most
+  7 requests, and after 3 Workday companies in a row return 429 the rest of Workday is skipped for that run.
+- **`eightfold_pcsx`:** newer Eightfold career sites (e.g. Citi). Config: `host`, `domain`, `locations`.
+- **`sitemap_jobs`:** Radancy/TalentBrew sites that publish `sitemap-jobs.xml` (e.g. Charles Schwab, Kaiser
+  Permanente). Config: `host`, `cities`, `country`. Title and city are read from each job URL.
+- **Scheduling:** an external trigger (cron-job.org calling the workflow's `dispatches` API with a fine-grained
+  token limited to this repo) runs the workflow on time. The built-in cron stays as a backup, and
+  `min_gap_hours` stops it from running again too soon.
