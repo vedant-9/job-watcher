@@ -5,7 +5,7 @@ Read it fully before changing anything.
 
 ## What this project is
 
-A small, free Python bot (standard library only, no pip installs) that runs on GitHub Actions twice a day.
+A small, free Python bot (standard library only, no pip installs) that runs on GitHub Actions a few times a day.
 It reads companies' official job boards, keeps only roles that match one person's preferences, and sends
 **new** openings to Telegram. It also appends links to `jobs_log.md` and records each run in `status.md`.
 
@@ -19,7 +19,7 @@ Each person runs their **own private copy** (their own repo, secrets and `config
 | `watcher.py` | Main flow: config, state, log, status, collect, evaluate | Rarely |
 | `filters.py` | Location, title and experience rules | Only to change the logic itself |
 | `notifier.py` | Telegram and email sending | Rarely |
-| `sources/` | One file per kind of career site (`greenhouse.py`, `lever.py`, `ashby.py`, `workday.py`, `smartrecruiters.py`, `eightfold.py`, `atlassian.py`, `apple.py`, plus `common.py`) | To add or fix a site type |
+| `sources/` | One file per kind of career site (`greenhouse.py`, `lever.py`, `ashby.py`, `workday.py`, `smartrecruiters.py`, `eightfold.py`, `eightfold_pcsx.py`, `sitemap_jobs.py`, `atlassian.py`, `apple.py`, plus `common.py`) | To add or fix a site type |
 | `.github/workflows/main.yml` | Schedule (cron is in UTC) and manual-run options | To change times |
 | `seen.json`, `jobs_log.md`, `status.md` | Created by the bot | Never edit by hand |
 
@@ -88,7 +88,9 @@ matching template:
 | `<tenant>.wdN.myworkdayjobs.com/<site>` | `{"name": "X", "ats": "workday", "host": "<tenant>.wdN.myworkdayjobs.com", "tenant": "<tenant>", "site": "<site>", "search": "software engineer"}` |
 | `jobs.smartrecruiters.com/<slug>` | `{"name": "X", "ats": "smartrecruiters", "slug": "<slug>"}` |
 
-Other ready types: `atlassian`, `apple`, `eightfold` (see the entries already in `config.json`).
+Other ready types: `atlassian`, `apple`, `eightfold`, `eightfold_pcsx` (newer Eightfold sites such as Citi) and
+`sitemap_jobs` (Radancy/TalentBrew sites with a public `sitemap-jobs.xml`, such as schwabjobs.com); copy a similar
+entry already in `config.json`.
 
 How to find the address: search the company's name plus "careers", open a job posting and look at the URL.
 Companies whose site only loads jobs in the browser (many big tech companies and banks) are not covered
@@ -118,7 +120,10 @@ new one.
 ## Schedule
 
 `.github/workflows/main.yml` uses a cron in **UTC**. India time is UTC+5:30, so `30 2,14 * * *` means
-8:00 AM and 8:00 PM IST. GitHub often starts scheduled runs hours late; run manually when something is urgent.
+8:00 AM and 8:00 PM IST. GitHub often starts scheduled runs hours late or drops them. For reliable timing, create a free job on
+cron-job.org that POSTs `{"ref":"main"}` to
+`https://api.github.com/repos/<user>/<repo>/actions/workflows/main.yml/dispatches` with a fine-grained token
+limited to that one repo (Actions: Read and write). Never share or screenshot that token.
 
 ## Running and testing
 
@@ -149,6 +154,9 @@ that must be rejected, and re-run it after every regex edit.
 - Failed sources get one more try after a pause at the end of the run. Permanent errors (404, 403) are not
   retried.
 - Requests to one host are paced and retried with backoff, because Workday throttles bursts.
+- One company is cut off after 150 s and the run stops starting new companies after about 21 min. Skipped
+  sources are listed in `status.md` and retried next run.
+- After 3 Workday sources in a row return HTTP 429, the rest of Workday is skipped for that run.
 - A Workday source that returns 0 postings is treated as a failure (wrong site name or search text).
 - `status.md` is rewritten every run. It also keeps the scheduled workflow from being disabled by GitHub
   for inactivity.
@@ -177,6 +185,8 @@ failing.
 |---|---|
 | `HTTP Error 404` | Wrong board name in `config.json`. Fix it or set `"enabled": false` |
 | `HTTP Error 403` | The site blocks automated requests. Leave it disabled; use that company's own alerts. Do not try to get around the block |
+| `HTTP Error 429` on many Workday sources | Workday is rate-limiting the shared GitHub IP. The watcher already slows down and skips the rest of Workday for that run. Do not trigger extra manual runs; wait a few days and check `status.md` |
+| A run is cancelled after 30 minutes | A site is stuck. The per-source time limit prevents this; check `status.md` for a timed-out source |
 | `Expecting value` or "bad reply ... empty body" | Throttling (common on Workday). Usually fixed by the built-in retries; if one source keeps failing, check `status.md` |
 | "returned 0 postings" | Wrong Workday site name; check the career-page URL |
 | No messages at all | Check the Actions tab for red runs, then the two secrets. A run that cannot send fails visibly |
