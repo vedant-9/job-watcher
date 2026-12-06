@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 07 Dec 2026, 03:32 AM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **JioStar**: [Software Development Engineer II (DevOps)](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II--DevOps-_JR12449) - Bengaluru - 2-4 yrs
+
+---
+
 ## 04 Dec 2026, 10:06 PM IST - 1 new job(s)
 
 ### Pune (1)
