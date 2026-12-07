@@ -2,6 +2,24 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 07 Dec 2026, 02:22 PM IST - 8 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (7)
+
+- **Apple**: [Software Engineer - Finance Data and Technology (FDT)](https://jobs.apple.com/en-in/details/200698102/software-engineer-finance-data-and-technology-fdt) - Bengaluru - 3-5 yrs
+- **HPE**: [Software Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Software-Engineer_1215856-2) - Bengaluru - 2-4 yrs
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12647) - Bengaluru - 4-6 yrs
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12642) - Bengaluru - 2-4 yrs
+- **Pure Storage**: [Member of Technical Staff - Portworx](https://job-boards.greenhouse.io/purestorage/jobs/8401675) - Bengaluru - 4+ yrs
+- **Wells Fargo**: [Senior Software Engineer](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer_R-576870) - Bengaluru - 4+ yrs
+- **Wells Fargo**: [Senior Software Engineer (Observability, Python, MongoDB, AI Framework)](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer--Observability--Python--MongoDB--AI-Framework-_R-573775) - Hyderabad - 4+ yrs
+
+### India, city not stated / Remote (India) (1)
+
+- **The Hartford**: [Senior Software Engineer  / Data](https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer----Data_R2627636) - India (city not stated) - 3-6 yrs
+
+---
+
 ## 07 Dec 2026, 03:32 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
