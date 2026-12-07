@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 07 Dec 2026, 08:10 PM IST - 1 new job(s)
+
+### Pune (1)
+
+- **DeepIntent**: [Senior Software Engineer](https://job-boards.greenhouse.io/deepintent/jobs/6241792004) - Pune - 3.5+ yrs
+
+---
+
 ## 07 Dec 2026, 02:22 PM IST - 8 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (7)
