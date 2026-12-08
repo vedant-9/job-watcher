@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 08 Dec 2026, 08:12 AM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **LinkedIn**: [Software Engineer - AEM Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000165810835) - Bengaluru - 2+ yrs
+
+---
+
 ## 07 Dec 2026, 08:10 PM IST - 1 new job(s)
 
 ### Pune (1)
