@@ -2,6 +2,21 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 08 Dec 2026, 02:17 PM IST - 5 new job(s)
+
+### Pune (1)
+
+- **Coupa**: [Software Engineer - 11961 Full stack (ROR + React.js)](https://jobs.lever.co/coupa/f35ae214-b530-4156-b77a-124fed2e9663) - Pune - exp not stated
+
+### Hyderabad / Bengaluru / Mumbai (4)
+
+- **JioStar**: [Senior Software Development Engineer](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Senior-Software-Development-Engineer_JR12649) - Bengaluru - 4-7 yrs
+- **PhonePe**: [Software Engineer (2 to 4 Years) - SRE Tools](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008132) - Bengaluru - 2-4 yrs
+- **Sarvam AI**: [Software Development Engineer 3, AI & Application Security](https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91) - Bengaluru - 3-6 yrs
+- **Sarvam AI**: [Software Development Engineer 3, Infrastructure Security (DevSecOps)](https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68) - Bengaluru - exp not stated
+
+---
+
 ## 08 Dec 2026, 08:12 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
