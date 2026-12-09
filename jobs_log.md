@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 09 Dec 2026, 08:05 PM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Citi**: [Fullstack Software Engineer](https://citi.eightfold.ai/careers/job/859038737695) - Pune - exp not stated
+
+---
+
 ## 09 Dec 2026, 02:05 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
