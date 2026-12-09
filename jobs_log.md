@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 09 Dec 2026, 02:05 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **6sense**: [Software Engineer III (Backend)](https://boards.greenhouse.io/6sense/jobs/8444306?gh_jid=8444306) - Bengaluru - 3+ yrs
+
+### India, city not stated / Remote (India) (1)
+
+- **Twilio**: [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8247112) - Remote (India) - 3-5 yrs
+
+---
+
 ## 09 Dec 2026, 08:06 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
