@@ -2,6 +2,21 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 10 Dec 2026, 02:24 PM IST - 5 new job(s)
+
+### Pune (4)
+
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004990) - Pune - 3-5 yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004433) - Pune - 4+ yrs
+- **Qualys**: [Senior Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Senior-Software-Engineer_R0004878) - Pune - 3-7 yrs
+- **Rockwell Automation**: [Application Developer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Application-Developer_R26-9148) - Pune / Hyderabad / Bengaluru - 4+ yrs
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Wells Fargo**: [Senior Software Engineer - Full Stack dev](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Full-Stack-dev_R-591627) - Hyderabad / Bengaluru - 4+ yrs
+
+---
+
 ## 09 Dec 2026, 08:05 PM IST - 1 new job(s)
 
 ### Pune (1)
