@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 10 Dec 2026, 08:05 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **LinkedIn**: [Software Engineer - Fullstack (HRIS)](https://jobs.smartrecruiters.com/LinkedIn3/744000166442664) - Bengaluru - 3+ yrs
+
+### India, city not stated / Remote (India) (1)
+
+- **Twilio**: [Software Engineer (L2), Applied Search](https://job-boards.greenhouse.io/twilio/jobs/8003041) - Remote (India) - 2+ yrs
+
+---
+
 ## 10 Dec 2026, 02:24 PM IST - 5 new job(s)
 
 ### Pune (4)
