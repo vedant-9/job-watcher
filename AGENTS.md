@@ -201,3 +201,12 @@ failing.
 4. Never ask for, store or print secrets. Never put them in files.
 5. When delivering changed files, list exactly which files to upload and where they go.
 6. LinkedIn and Indeed are not scraped. Tell the person to use those sites' built-in job alerts.
+
+
+## Two runners: GitHub is the source of truth
+
+All code and `config.json` live in the GitHub repo. A second, small GitLab project (`job-watcher-gitlab`) only
+contains a `.gitlab-ci.yml` and its own state files; its job clones the GitHub repo each run and reads only the
+Workday companies, because Workday blocks GitHub's IP addresses. Split with environment variables:
+`WATCHER_SKIP_ATS` (GitHub) and `WATCHER_ONLY_ATS`, `WATCHER_SUFFIX`, `WATCHER_LABEL`, `WORKDAY_GAP` (GitLab).
+Never copy code into the GitLab project, and never put tokens in either repo (use CI variables or secrets).

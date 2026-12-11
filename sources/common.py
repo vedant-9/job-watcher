@@ -1,5 +1,6 @@
 """Shared HTTP helpers for all sources."""
 import html
+import os
 import json
 import re
 import time
@@ -12,7 +13,7 @@ UA = "Mozilla/5.0 (job-watcher personal script)"
 
 _last_hit = {}          # host -> time of last request (polite pacing per host)
 MIN_GAP = 0.6           # seconds between requests to the same host
-WORKDAY_GAP = 1.5       # Workday limits by IP across ALL its tenants, so one shared, slower pace for every myworkdayjobs.com host
+WORKDAY_GAP = float(os.getenv("WORKDAY_GAP", "1.5"))        # Workday limits by IP across ALL its tenants, so one shared, slower pace for every myworkdayjobs.com host
 
 
 class BadReply(ValueError):

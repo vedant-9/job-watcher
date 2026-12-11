@@ -101,3 +101,18 @@ or a site that blocks automated requests (HTTP 403; leave it off and use that co
 - **Scheduling:** an external trigger (cron-job.org calling the workflow's `dispatches` API with a fine-grained
   token limited to this repo) runs the workflow on time. The built-in cron stays as a backup, and
   `min_gap_hours` stops it from running again too soon.
+
+
+## Two runners: GitHub is the source of truth
+
+- **GitHub (this repo) is the single home of the code and `config.json`.** Never edit code anywhere else.
+- **GitLab (project `job-watcher-gitlab`) only runs the Workday companies.** Workday blocks GitHub's IP
+  addresses (HTTP 429), so the GitLab job downloads this repo on every run, reads only `ats: workday`
+  companies and sends results to the same Telegram chat. It keeps its own files in the GitLab project:
+  `seen_gitlab.json`, `jobs_log_gitlab.md`, `status_gitlab.md`.
+- **Split is done by environment variables:** GitHub sets `WATCHER_SKIP_ATS=workday` (in `main.yml`);
+  GitLab sets `WATCHER_ONLY_ATS=workday`, `WATCHER_SUFFIX=_gitlab`, `WATCHER_LABEL` and `WORKDAY_GAP`
+  (in its `.gitlab-ci.yml`). Telegram secrets are stored in both places (same bot, same chat).
+- To move another blocked source type to GitLab, add its `ats` name to `WATCHER_ONLY_ATS` there and to
+  `WATCHER_SKIP_ATS` in `main.yml`.
+- GitLab's free plan has about 400 CI minutes a month. If they run out, reduce its schedule.

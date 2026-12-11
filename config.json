@@ -866,6 +866,26 @@
         "mumbai"
       ],
       "country": "India"
+    },
+    {
+      "name": "Kaiser Permanente",
+      "ats": "sitemap_jobs",
+      "host": "www.kaiserpermanentejobs.org",
+      "cities": [
+        "pune",
+        "bengaluru",
+        "hyderabad",
+        "mumbai"
+      ],
+      "country": "India"
+    },
+    {
+      "name": "Zendesk",
+      "ats": "workday",
+      "host": "zendesk.wd1.myworkdayjobs.com",
+      "tenant": "zendesk",
+      "site": "zendesk",
+      "search": "software engineer"
     }
   ],
   "include_remote": true,

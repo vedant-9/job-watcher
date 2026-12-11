@@ -36,9 +36,14 @@ from sources import FETCHERS, IMPORT_ERRORS, fetch_detail
 
 HERE = Path(__file__).parent
 CONFIG_PATH = HERE / "config.json"
-STATE_PATH = HERE / "seen.json"
-LOG_PATH = HERE / "jobs_log.md"
-STATUS_PATH = HERE / "status.md"
+# A second runner (GitLab, for Workday) uses its own files and label so it never clashes with the GitHub run.
+SUFFIX = os.getenv("WATCHER_SUFFIX", "")          # e.g. "_gitlab"
+LABEL = os.getenv("WATCHER_LABEL", "")            # e.g. " (Workday via GitLab)"
+ONLY_ATS = {x.strip() for x in os.getenv("WATCHER_ONLY_ATS", "").split(",") if x.strip()}
+SKIP_ATS = {x.strip() for x in os.getenv("WATCHER_SKIP_ATS", "").split(",") if x.strip()}
+STATE_PATH = HERE / f"seen{SUFFIX}.json"
+LOG_PATH = HERE / f"jobs_log{SUFFIX}.md"
+STATUS_PATH = HERE / f"status{SUFFIX}.md"
 LOG_HEADER = "# Job openings log\n\nNewest run first. Each section lists the NEW openings found in that run.\n\n"
 MAX_FIRST_RUN = 100
 STATS = []
@@ -122,7 +127,7 @@ def _too_soon(cfg):
     fire every 2 hours (GitHub drops or delays some runs) and still gives about 4 real runs a day.
     Manual runs and check/only runs are never skipped."""
     gap = cfg.get("min_gap_hours", 0)
-    if not gap or os.getenv("GITHUB_EVENT_NAME") != "schedule":
+    if not gap or "schedule" not in (os.getenv("GITHUB_EVENT_NAME"), os.getenv("CI_PIPELINE_SOURCE")):
         return False
     last = _last_run_time()
     if not last:
@@ -299,6 +304,10 @@ def main():
     ap.add_argument("--only", help="list ALL current matching jobs for one company (ignores seen.json, saves nothing)")
     args = ap.parse_args()
     cfg = json.loads(CONFIG_PATH.read_text())
+    if ONLY_ATS:
+        cfg["companies"] = [c for c in cfg["companies"] if c["ats"] in ONLY_ATS]
+    if SKIP_ATS:
+        cfg["companies"] = [c for c in cfg["companies"] if c["ats"] not in SKIP_ATS]
 
     if args.exp:
         req = parse_experience(args.exp)
@@ -358,7 +367,7 @@ def main():
     footer = ""
     if errors:
         footer = (f"\n\n{len(errors)} source(s) failed: " + ", ".join(n for n, _ in errors)
-                  + ". Details: status.md in the repo.")
+                  + f". Details: {STATUS_PATH.name} in the repo.")
     if keep:
         to_send = keep
         if first_run and len(keep) > MAX_FIRST_RUN:
@@ -371,7 +380,7 @@ def main():
             sys.exit(1)
         write_log(keep, cfg)
     elif _heartbeat_due(cfg):
-        notify(f"Job watcher ran OK: {len(STATS)} sources read, no new matching jobs." + footer, "Job watcher: no new jobs")
+        notify(f"Job watcher{LABEL} ran OK: {len(STATS)} sources read, no new matching jobs." + footer, "Job watcher: no new jobs")
     else:
         print("No new matching jobs.")
     write_status(errors, len(keep))
