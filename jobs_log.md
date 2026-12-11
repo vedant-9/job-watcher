@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 11 Dec 2026, 02:07 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Databricks**: [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) - Mumbai - exp not stated
+
+---
+
 ## 10 Dec 2026, 08:05 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
