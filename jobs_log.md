@@ -2,6 +2,16 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 11 Dec 2026, 08:06 PM IST - 3 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (3)
+
+- **LinkedIn**: [Senior Software Engineer - Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000166600489) - Bengaluru - 4+ yrs
+- **LinkedIn**: [Software Engineer - Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000166598816) - Bengaluru - 2+ yrs
+- **LinkedIn**: [Software Engineer - GTM](https://jobs.smartrecruiters.com/LinkedIn3/744000166600409) - Bengaluru - 3+ yrs
+
+---
+
 ## 11 Dec 2026, 02:07 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
