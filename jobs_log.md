@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 12 Dec 2026, 08:05 AM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Kaseya**: [Software Engineer II– Backup (Go/PHP)](https://www.kaseya.com/careers/jobs/id/6192733004/?gh_jid=6192733004) - Pune - 3+ yrs
+
+---
+
 ## 11 Dec 2026, 08:06 PM IST - 3 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (3)
