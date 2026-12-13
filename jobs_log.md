@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 13 Dec 2026, 08:15 AM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0004998) - Pune - 2-4 yrs
+
+---
+
 ## 12 Dec 2026, 08:05 AM IST - 1 new job(s)
 
 ### Pune (1)
