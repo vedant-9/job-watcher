@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 14 Dec 2026, 02:07 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **LinkedIn**: [Software Engineer (Data)](https://jobs.smartrecruiters.com/LinkedIn3/744000166883889) - Bengaluru - 2+ yrs
+
+---
+
 ## 13 Dec 2026, 08:15 AM IST - 1 new job(s)
 
 ### Pune (1)
