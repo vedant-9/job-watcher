@@ -34,6 +34,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ONLY: ${{ github.event.inputs.only }}
+          WATCHER_SKIP_ATS: workday
         run: |
           if [ "$ONLY" = "check" ]; then
             python watcher.py --check
