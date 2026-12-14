@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 14 Dec 2026, 08:06 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Commvault**: [Backend - Senior Engineer](https://job-boards.greenhouse.io/commvault/jobs/5376612008) - Bengaluru - 4+ yrs
+
+---
+
 ## 14 Dec 2026, 02:07 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
