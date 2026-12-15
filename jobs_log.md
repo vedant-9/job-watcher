@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 15 Dec 2026, 08:03 PM IST - 2 new job(s)
+
+### Pune (1)
+
+- **Citi**: [Agentic AI Engineer - AVP](https://citi.eightfold.ai/careers/job/859039356694) - Pune - 3-5 yrs
+
+### India, city not stated / Remote (India) (1)
+
+- **NielsenIQ**: [Senior BI, Data & AI Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000167128400) - India (city not stated) - 3+ yrs
+
+---
+
 ## 15 Dec 2026, 02:01 PM IST - 3 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (3)
