@@ -2,6 +2,16 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 15 Dec 2026, 02:01 PM IST - 3 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (3)
+
+- **Apple**: [AI Engineer (Platform Engineering)](https://jobs.apple.com/en-in/details/200699498/ai-engineer-platform-engineering) - Hyderabad - 3+ yrs
+- **Apple**: [Java Full Stack Developer - AiDP](https://jobs.apple.com/en-in/details/200698980/java-full-stack-developer-aidp) - Hyderabad - 3-8 yrs
+- **Apple**: [ML System Software Engineer](https://jobs.apple.com/en-in/details/200699728/ml-system-software-engineer) - Bengaluru - 3+ yrs
+
+---
+
 ## 14 Dec 2026, 08:06 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
