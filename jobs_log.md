@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 16 Dec 2026, 08:02 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (2)
+
+- **PhonePe**: [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008763) - Bengaluru - 3+ yrs
+- **Pure Storage**: [Member of Technical Staff - Flash Array (Files)](https://job-boards.greenhouse.io/purestorage/jobs/8392207) - Bengaluru - 3+ yrs
+
+---
+
 ## 16 Dec 2026, 02:01 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (2)
