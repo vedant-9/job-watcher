@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 16 Dec 2026, 02:01 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (2)
+
+- **Glean**: [Software Engineer - Support Tools ](https://job-boards.greenhouse.io/gleanwork/jobs/4536272005) - Bengaluru - 2+ yrs
+- **LinkedIn**: [Software Engineer- Full stack (MSFT)](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) - Bengaluru - 2+ yrs
+
+---
+
 ## 16 Dec 2026, 07:42 AM IST - 2 new job(s)
 
 ### Pune (2)
