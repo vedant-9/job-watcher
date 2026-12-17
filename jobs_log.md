@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 17 Dec 2026, 08:02 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (2)
+
+- **Conga**: [Software Engineer, DevOps](https://job-boards.greenhouse.io/conga/jobs/5181374007) - Bengaluru - 2-5 yrs
+- **Pure Storage**: [Member of Technical Staff, Flash Blade (File Protocols)](https://job-boards.greenhouse.io/purestorage/jobs/8437587) - Bengaluru - 3+ yrs
+
+---
+
 ## 17 Dec 2026, 02:01 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
