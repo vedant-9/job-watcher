@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 19 Dec 2026, 08:02 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Okta**: [Senior software engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242449) - Bengaluru - 4+ yrs
+
+---
+
 ## 18 Dec 2026, 08:02 PM IST - 2 new job(s)
 
 ### Pune (1)
