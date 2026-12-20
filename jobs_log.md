@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 21 Dec 2026, 01:26 AM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Pure Storage**: [Member Of Technical Staff, FlashArray](https://job-boards.greenhouse.io/purestorage/jobs/8492523) - Bengaluru - 3+ yrs
+
+---
+
 ## 19 Dec 2026, 08:02 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
