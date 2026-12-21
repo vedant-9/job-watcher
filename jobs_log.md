@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 21 Dec 2026, 08:02 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (2)
+
+- **Apple**: [Software Development Engineer - Test](https://jobs.apple.com/en-in/details/200690088/software-development-engineer-test) - Hyderabad - exp not stated
+- **Scopely**: [	Software Engineer (Backend) - WWE Champions](https://job-boards.greenhouse.io/scopely/jobs/5501988008?gh_jid=5501988008) - Bengaluru - exp not stated
+
+---
+
 ## 21 Dec 2026, 01:26 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
