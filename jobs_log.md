@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 22 Dec 2026, 02:01 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Apple**: [ML System Software Engineer](https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer) - Bengaluru - 3+ yrs
+
+---
+
 ## 21 Dec 2026, 08:02 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (2)
