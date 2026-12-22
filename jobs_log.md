@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 22 Dec 2026, 08:02 PM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Citi**: [Agentic AI Engineer - AVP](https://citi.eightfold.ai/careers/job/859039356850) - Pune - 3-5 yrs
+
+---
+
 ## 22 Dec 2026, 02:01 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Mumbai (1)
