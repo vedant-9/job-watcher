@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 31 Dec 2026, 02:01 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Mumbai (1)
+
+- **Cohere Health**: [Software Engineer](https://job-boards.greenhouse.io/coherehealth/jobs/7980642003) - Hyderabad - 4-6 yrs
+
+---
+
 ## 23 Dec 2026, 02:53 AM IST - 1 new job(s)
 
 ### Pune (1)
